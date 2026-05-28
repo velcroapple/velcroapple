@@ -2,13 +2,11 @@
 <p align="center">
   <img src="https://zane-nostalgia.kiyo-n-zane.com/scenes/meteors/api?height=200&bannerText=AVISHA+MATHUR&bannerColor=%23827bb7&color=%238a8a7b&density=20&width=1600" alt="Avisha Mathur" />
 </p>
-<h3 align="center">Learner | Builder | Electrical Engineering Sophomore at IIT Madras</h3>
+<h3 align="center">Learner | Builder | Electrical Engineering Junior at IIT Madras</h3>
 
 - 🔭 I’m currently working on [Restless Multi Armed Bandits](https://github.com/velcroapple/RMAB_project)
 
 - 🌱 I’m currently learning **Verilog, LTSpice, Digital Signal Processing**
-
-- 💬 Ask me about **The latest AI Research, Mathematical Modelling, Neuromorphic Computing, Microprocessor Programming**
 
 - 📫 How to reach me **https://www.linkedin.com/in/avisha-mathur/**
 
