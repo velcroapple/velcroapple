@@ -1,7 +1,4 @@
-<h1 align="center">Hi There 👋, I'm</h1>
-<p align="center">
-  <img src="https://zane-nostalgia.kiyo-n-zane.com/scenes/meteors/api?height=200&bannerText=AVISHA+MATHUR&bannerColor=%23827bb7&color=%238a8a7b&density=20&width=1600" alt="Avisha Mathur" />
-</p>
+<h1 align="center">Hi There, I'm Avisha Mathur</h1>
 <h3 align="center">Learner | Builder | Electrical Engineering Junior at IIT Madras</h3>
 
 - 🔭 I’m currently working on [Restless Multi Armed Bandits](https://github.com/velcroapple/RMAB_project)
