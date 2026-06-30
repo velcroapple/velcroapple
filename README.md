@@ -1,13 +1,13 @@
 <h1 align="center">Hi There, I'm Avisha Mathur</h1>
-<h3 align="center">Learner | Builder | Electrical Engineering Junior at IIT Madras</h3>
+<h3 align="center">Electrical Engineering Junior at IIT Madras</h3>
 
-- 🔭 I’m currently working on [Restless Multi Armed Bandits](https://github.com/velcroapple/RMAB_project)
+-  I’m currently working on [Restless Multi Armed Bandits](https://github.com/velcroapple/RMAB_project)
 
-- 🌱 I’m currently learning **Verilog, LTSpice, Digital Signal Processing**
+-  I’m currently learning **Verilog, Computer Architecture, How to write better**
 
-- 📫 How to reach me **https://www.linkedin.com/in/avisha-mathur/**
+-  How to reach me **https://www.linkedin.com/in/avisha-mathur/**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1hqGUFViRcjQ9VH6_oVcNUIE59SaEj-8S/view?usp=sharing](https://drive.google.com/file/d/1hqGUFViRcjQ9VH6_oVcNUIE59SaEj-8S/view?usp=sharing)
+-  Know about my experiences [Research Resume](https://drive.google.com/file/d/1RC_FcEAy0q_jKt67JbLLQR536agbPIPj/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
